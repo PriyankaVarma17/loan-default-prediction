@@ -44,3 +44,7 @@ jupyter notebook loan_default_prediction.ipynb
 
 ## Tools
 Python · pandas · NumPy · scikit-learn (Pipelines, ColumnTransformer) · matplotlib · seaborn · Jupyter
+
+## Author
+
+**Priyanka Varma**, Data Scientist based in Sydney, Australia · [GitHub](https://github.com/PriyankaVarma17) · [LinkedIn](https://www.linkedin.com/in/priyanka-varma-177865290)
